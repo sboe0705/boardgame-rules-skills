@@ -66,7 +66,7 @@ This skill holds the complete rules of *Die Crew – Jagd um die Welt* in `refer
 
 ## Sources
 
-- Rulebook / Anleitung (PDF, German, KOSMOS, © 2026, file "DieCrew3_Anleitung_DE_web.pdf", Art.-Nr. 687250) – provided by the user; available via the KOSMOS product page.
+- Rulebook / Anleitung (PDF, German, KOSMOS, © 2026): https://www.kosmos.de/cdn/shop/files/4002051687250_DieCrew3_Anleitung_DE_web.pdf?v=1700572076758393491
 - Product page (KOSMOS): https://www.kosmos.de/en/products/die-crew-jagd-um-die-welt
 
-If a player wants to check the original text, give them the page number and point to the rulebook PDF.
+If a player wants to check the original text, give them the page number and the PDF link.
